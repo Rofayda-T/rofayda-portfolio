@@ -7,7 +7,7 @@ const description =
   "Rofayda Taha, Software Engineer (AI & reinforcement learning) in Istanbul. Drone swarm RL research, Laravel SaaS, full-stack projects.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://rofayda-taha.vercel.app"),
+  metadataBase: new URL("https://rofayda-portfolio.vercel.app"),
   title: "Rofayda Taha · Software Engineer",
   description,
   openGraph: { title: "Rofayda Taha · Software Engineer", description, images: ["/rofayda.png"], type: "website" },
