@@ -18,7 +18,7 @@
         "Stable-Baselines3",
         "PPO"
       ],
-      "repo": ""
+      "repo": "https://github.com/Rofayda-T/drone-swarm-rl"
     },
     {
       "id": "green-ai",
@@ -28,7 +28,7 @@
         "Systematic mapping",
         "Machine learning"
       ],
-      "repo": ""
+      "repo": "https://github.com/Rofayda-T/green-ai-review"
     },
     {
       "id": "ai-social-saas",
