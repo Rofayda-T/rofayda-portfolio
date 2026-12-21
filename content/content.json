@@ -1,0 +1,804 @@
+{
+  "links": {
+    "email": "rofaydabadertaha@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rofaydataha615/",
+    "github": "https://github.com/Rofayda-T",
+    "medium": "https://medium.com/@rofaydabadertaha",
+    "cv": "/Rofayda-Taha-CV.pdf",
+    "photo": "/rofayda.png"
+  },
+  "projects": [
+    {
+      "id": "drone-swarm",
+      "date": "2025-12",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "Gymnasium",
+        "Stable-Baselines3",
+        "PPO"
+      ],
+      "repo": ""
+    },
+    {
+      "id": "green-ai",
+      "date": "2026-06",
+      "tech": [
+        "Green AI",
+        "Systematic mapping",
+        "Machine learning"
+      ],
+      "repo": ""
+    },
+    {
+      "id": "ai-social-saas",
+      "date": "2025-09",
+      "tech": [
+        "Laravel",
+        "PHP",
+        "OpenAI API",
+        "Redis",
+        "Stripe",
+        "Chart.js"
+      ],
+      "repo": ""
+    },
+    {
+      "id": "multivendor-ecommerce",
+      "date": "2025-07",
+      "tech": [
+        "Laravel",
+        "MySQL",
+        "Docker",
+        "CI/CD",
+        "Chart.js"
+      ],
+      "repo": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "sanad",
+      "start": "2026-06",
+      "end": null
+    },
+    {
+      "id": "iso",
+      "start": "2026-08",
+      "end": "2026-10"
+    },
+    {
+      "id": "mrbit-fullstack",
+      "start": "2025-07",
+      "end": "2025-09"
+    },
+    {
+      "id": "mrbit-backend",
+      "start": "2025-06",
+      "end": "2025-07"
+    },
+    {
+      "id": "tour-guide",
+      "start": "2025-06",
+      "end": "2025-08"
+    },
+    {
+      "id": "customer-service",
+      "start": "2024-06",
+      "end": "2024-09"
+    }
+  ],
+  "skills": [
+    {
+      "id": "languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "Java",
+        "C++",
+        "C#",
+        "PHP",
+        "SQL",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "id": "ai",
+      "items": [
+        "PyTorch",
+        "Reinforcement learning (PPO)",
+        "Gymnasium",
+        "Stable-Baselines3",
+        "Multi-agent systems"
+      ]
+    },
+    {
+      "id": "web",
+      "items": [
+        "Laravel",
+        "React",
+        "Node.js",
+        "REST APIs",
+        "AJAX",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": "tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "MySQL",
+        "Postman",
+        "Linux",
+        "Docker",
+        "Visual Studio",
+        "Claude"
+
+      ]
+    }
+  ],
+  "locales": {
+    "en": {
+      "langName": "English",
+      "dir": "ltr",
+      "ui": {
+        "close": "Close",
+        "viewRepo": "View repository",
+        "repoSoon": "Repository coming soon · GitHub profile",
+        "present": "Present",
+        "downloadCv": "Download CV",
+        "skip": "Skip to sections",
+        "hint": "Click a drone (or press Tab) to explore",
+        "language": "Language",
+        "sections": "Portfolio sections",
+        "details": "Show details",
+        "hideDetails": "Hide details",
+        "open": "Open",
+        "agent": "RL agent",
+        "episode": "episode",
+        "reward": "reward",
+        "scrollHint": "Scroll to descend"
+      },
+      "hero": {
+        "name": "Rofayda Taha",
+        "role": "Software Engineer · AI & Reinforcement Learning",
+        "tagline": "Full-stack engineer by training and AI builder by curiosity, I turn complex ideas into intelligent software, from the research behind it to the product people actually use."
+      },
+      "nav": {
+        "about": "About",
+        "projects": "Projects",
+        "experience": "Experience",
+        "skills": "Skills",
+        "contact": "Contact",
+        "blog": "Blog"
+      },
+      "about": {
+        "photoAlt": "Portrait of Rofayda Taha",
+        "paragraphs": [
+          "Software Engineering graduate from Haliç University, Istanbul (2022–2026). I work where software meets systems that learn: reinforcement learning, multi-agent coordination and full-stack web platforms.",
+          "As an intern I built a Laravel SaaS and a multi-vendor e-commerce backend. I trained a PPO drone swarm for search and rescue, and I now coordinate mobile app development for a legal services company in Qatar.",
+          "I speak Arabic, English and Turkish. I care about AI that is efficient as well as smart, which is the topic of my Green AI graduation paper."
+        ],
+        "facts": [
+          {
+            "label": "Based in",
+            "value": "Istanbul, Türkiye"
+          },
+          {
+            "label": "Education",
+            "value": "BSc Software Engineering, Haliç University"
+          },
+          {
+            "label": "Languages",
+            "value": "Arabic · English · Turkish (B2)"
+          },
+          {
+            "label": "Focus",
+            "value": "RL · Multi-agent systems · Full-stack"
+          }
+        ]
+      },
+      "projects": {
+        "intro": "Select a project for a short summary and its repository.",
+        "items": {
+          "drone-swarm": {
+            "name": "Autonomous Drone Swarm Coordination",
+            "summary": "A 3-drone search-and-rescue swarm trained with parameter-shared PPO in a custom Gymnasium simulation of disaster zones.",
+            "highlights": [
+              "64% faster victim localization",
+              "96% detection success rate",
+              "Thermal + UWB radar sensor fusion filters decoys and detects breathing under rubble",
+              "Potential-based reward shaping to solve sparse rewards"
+            ]
+          },
+          "green-ai": {
+            "name": "Green AI Paradigms (graduation paper)",
+            "summary": "A systematic mapping study of resource allocation methods for sustainable machine learning.",
+            "highlights": [
+              "Energy-efficient algorithmic optimizations",
+              "Deep learning training profiles",
+              "Resource allocation models"
+            ]
+          },
+          "ai-social-saas": {
+            "name": "AI Social Media SaaS",
+            "summary": "A multi-tenant Laravel platform that writes posts with the ChatGPT API and publishes them to Facebook, Instagram and Twitter.",
+            "highlights": [
+              "OpenAI moderation for compliance",
+              "Scheduled publishing with Laravel queues + Redis",
+              "Stripe subscriptions, RBAC, team workflows and multi-language support",
+              "Analytics and sentiment dashboards"
+            ]
+          },
+          "multivendor-ecommerce": {
+            "name": "Multi-Vendor E-commerce Backend",
+            "summary": "A scalable Laravel/MySQL backend with sub-order splitting, vendor onboarding and multi-currency pricing.",
+            "highlights": [
+              "Real-time shipment tracking through logistics APIs",
+              "AI-driven fraud detection for payments",
+              "Product recommendations and vendor analytics",
+              "Docker, CI/CD, SQLi/XSS protection"
+            ]
+          }
+        }
+      },
+      "experience": {
+        "intro": "From customer service to coordinating a mobile app build.",
+        "items": {
+          "sanad": {
+            "role": "Project Coordination & Mobile App Development Assistant",
+            "org": "Sanad Company",
+            "place": "Qatar · Remote",
+            "points": [
+              "Plan and coordinate the development of a mobile app for a legal services company",
+              "Structure project plans, track milestones and manage deliverables",
+              "Communicate requirements between stakeholders and the development team"
+            ]
+          },
+          "iso": {
+            "role": "Student Assistant, International Student Office",
+            "org": "Haliç University",
+            "place": "Istanbul",
+            "points": [
+              "Supported registration, document verification and orientation for international students",
+              "Trilingual support in English, Arabic and Turkish"
+            ]
+          },
+          "mrbit-fullstack": {
+            "role": "Full-Stack AI Developer Intern",
+            "org": "Mr Bit Academy",
+            "place": "Istanbul",
+            "points": [
+              "Built a multi-tenant Laravel SaaS with ChatGPT content generation",
+              "OAuth social publishing, Stripe subscriptions, RBAC and REST APIs (Sanctum)"
+            ]
+          },
+          "mrbit-backend": {
+            "role": "Backend Developer Intern",
+            "org": "Mr Bit Academy",
+            "place": "Istanbul",
+            "points": [
+              "Architected a multi-vendor e-commerce backend in Laravel/MySQL",
+              "Logistics API integrations, fraud detection, Docker and CI/CD"
+            ]
+          },
+          "tour-guide": {
+            "role": "Volunteer Tour Guide",
+            "org": "Community Cultural Program",
+            "place": "Istanbul",
+            "points": [
+              "Guided international groups across Istanbul's historic sites in three languages"
+            ]
+          },
+          "customer-service": {
+            "role": "Customer Service Representative",
+            "org": "E-commerce Platform",
+            "place": "Istanbul · Remote",
+            "points": [
+              "Resolved international client inquiries and managed feedback loops"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "intro": "The tools I reach for.",
+        "groups": {
+          "languages": "Programming languages",
+          "ai": "AI & machine learning",
+          "web": "Web development",
+          "tools": "Tools & platforms"
+        },
+        "spokenTitle": "Spoken languages",
+        "spoken": [
+          "Arabic (native)",
+          "English (fluent)",
+          "Turkish (B2)"
+        ]
+      },
+      "contact": {
+        "body": "Open to software engineering and AI/ML roles. Email is the fastest way to reach me.",
+        "email": "Email",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "medium": "Medium"
+      },
+      "blog": {
+        "body": "I write about AI, reinforcement learning and what I learn along the way.",
+        "cta": "Read on Medium"
+      },
+      "forest": {
+        "eyebrow": "Green AI Ecosystem",
+        "title": "Watch my experience grow",
+        "intro": "The trunk is my degree. Each branch is a role, and each glowing leaf is a project. Scroll to grow the tree.",
+        "sky": "Sky synced to your local time",
+        "phases": {
+          "night": "night",
+          "dawn": "dawn",
+          "day": "day",
+          "dusk": "dusk"
+        },
+        "rootsLabel": "Roots · 2022",
+        "rootsText": "BSc Software Engineering, Haliç University",
+        "viewProject": "View project"
+      },
+      "contactForm": {
+        "title": "Ground station",
+        "intro": "Send a message and a drone will carry it to my inbox.",
+        "name": "Your name",
+        "email": "Your email",
+        "message": "Message",
+        "send": "Launch message",
+        "sending": "Drone in flight…",
+        "sent": "Delivered. I'll reply soon.",
+        "error": "Something went wrong. Please email me directly.",
+        "fallback": "Your email app opened with the message ready to send."
+      },
+      "co2": {
+        "badge": "This visit ≈ {g} g CO₂",
+        "detail": "{mb} MB transferred, estimated live with the Sustainable Web Design model."
+      }
+    },
+    "ar": {
+      "langName": "العربية",
+      "dir": "rtl",
+      "ui": {
+        "close": "إغلاق",
+        "viewRepo": "عرض المستودع",
+        "repoSoon": "المستودع قريبًا · صفحتي على GitHub",
+        "present": "حتى الآن",
+        "downloadCv": "تحميل السيرة الذاتية",
+        "skip": "انتقل إلى الأقسام",
+        "hint": "اضغط على طائرة (أو استخدم Tab) للاستكشاف",
+        "language": "اللغة",
+        "sections": "أقسام الموقع",
+        "details": "عرض التفاصيل",
+        "hideDetails": "إخفاء التفاصيل",
+        "open": "فتح",
+        "agent": "وكيل التعلّم المعزّز",
+        "episode": "الحلقة",
+        "reward": "المكافأة",
+        "scrollHint": "مرّر للأسفل للهبوط"
+      },
+      "hero": {
+        "name": "رفيدة طه",
+        "role": "مهندسة برمجيات · الذكاء الاصطناعي والتعلّم المعزّز",
+        "tagline": "مهندسة Full-Stack بالتكوين، ومطوّرة للذكاء الاصطناعي بدافع الفضول. أحوّل الأفكار المعقّدة إلى برمجيات ذكية، من البحث الذي يقف خلفها إلى المنتج الذي يستخدمه الناس فعلًا."
+      },
+      "nav": {
+        "about": "نبذة عني",
+        "projects": "المشاريع",
+        "experience": "الخبرات",
+        "skills": "المهارات",
+        "contact": "تواصل",
+        "blog": "المدونة"
+      },
+      "about": {
+        "photoAlt": "صورة رفيدة طه",
+        "paragraphs": [
+          "خريجة هندسة البرمجيات من جامعة هاليتش في إسطنبول (2022–2026). أعمل حيث تلتقي البرمجيات بالأنظمة التي تتعلّم: التعلّم المعزّز، وتنسيق الأنظمة متعددة الوكلاء، ومنصات الويب المتكاملة.",
+          "خلال تدريبي طوّرت منصة SaaS باستخدام Laravel وخلفية لمتجر إلكتروني متعدد البائعين. درّبت سربًا من الطائرات المسيّرة بخوارزمية PPO لعمليات البحث والإنقاذ، وأعمل حاليًا على تنسيق تطوير تطبيق جوّال لشركة خدمات قانونية في قطر.",
+          "أتحدث العربية والإنجليزية والتركية. يهمّني أن يكون الذكاء الاصطناعي فعّالًا في استهلاك الموارد لا ذكيًا فقط، وهذا موضوع بحث تخرّجي عن الذكاء الاصطناعي الأخضر."
+        ],
+        "facts": [
+          {
+            "label": "المدينة",
+            "value": "إسطنبول، تركيا"
+          },
+          {
+            "label": "التعليم",
+            "value": "بكالوريوس هندسة البرمجيات، جامعة هاليتش"
+          },
+          {
+            "label": "اللغات",
+            "value": "العربية · الإنجليزية · التركية (B2)"
+          },
+          {
+            "label": "مجال التركيز",
+            "value": "التعلّم المعزّز · الأنظمة متعددة الوكلاء · تطوير الويب المتكامل"
+          }
+        ]
+      },
+      "projects": {
+        "intro": "اختر مشروعًا لعرض ملخص قصير ورابط المستودع.",
+        "items": {
+          "drone-swarm": {
+            "name": "تنسيق سرب طائرات مسيّرة ذاتية التحكم",
+            "summary": "سرب من ثلاث طائرات مسيّرة للبحث والإنقاذ، مدرَّب بخوارزمية PPO بمعاملات مشتركة داخل محاكاة مخصّصة لمناطق الكوارث مبنية على Gymnasium.",
+            "highlights": [
+              "تحديد مواقع الضحايا أسرع بنسبة 64%",
+              "نسبة نجاح في الكشف تبلغ 96%",
+              "دمج بيانات الكاميرا الحرارية ورادار UWB لاستبعاد الأهداف الوهمية ورصد التنفّس تحت الأنقاض",
+              "تشكيل المكافآت القائم على الجهد لحل مشكلة ندرة المكافآت"
+            ]
+          },
+          "green-ai": {
+            "name": "نماذج الذكاء الاصطناعي الأخضر (بحث التخرّج)",
+            "summary": "دراسة مسح منهجي لأساليب توزيع الموارد في تعلّم الآلة المستدام.",
+            "highlights": [
+              "تحسينات خوارزمية موفّرة للطاقة",
+              "أنماط تدريب نماذج التعلّم العميق",
+              "نماذج توزيع الموارد"
+            ]
+          },
+          "ai-social-saas": {
+            "name": "منصة SaaS لوسائل التواصل بالذكاء الاصطناعي",
+            "summary": "منصة Laravel متعددة المستأجرين تكتب المنشورات عبر ChatGPT API وتنشرها على Facebook وInstagram وTwitter.",
+            "highlights": [
+              "إشراف OpenAI على المحتوى لضمان الامتثال",
+              "جدولة النشر باستخدام Laravel Queues وRedis",
+              "اشتراكات Stripe وصلاحيات الأدوار وتعاون الفرق ودعم تعدد اللغات",
+              "لوحات تحليلات وتتبّع للمشاعر"
+            ]
+          },
+          "multivendor-ecommerce": {
+            "name": "خلفية متجر إلكتروني متعدد البائعين",
+            "summary": "خلفية قابلة للتوسّع مبنية على Laravel وMySQL، تدعم تقسيم الطلبات الفرعية وتسجيل البائعين والتسعير بعملات متعددة.",
+            "highlights": [
+              "تتبّع الشحنات لحظيًا عبر واجهات شركات الشحن",
+              "كشف الاحتيال في المدفوعات بالذكاء الاصطناعي",
+              "توصيات المنتجات وتحليلات البائعين",
+              "Docker وCI/CD والحماية من SQLi وXSS"
+            ]
+          }
+        }
+      },
+      "experience": {
+        "intro": "من خدمة العملاء إلى تنسيق بناء تطبيق جوّال.",
+        "items": {
+          "sanad": {
+            "role": "مساعدة تنسيق المشاريع وتطوير تطبيقات الجوّال",
+            "org": "شركة سند",
+            "place": "قطر · عن بُعد",
+            "points": [
+              "التخطيط لتطوير تطبيق جوّال لشركة خدمات قانونية وتنسيقه",
+              "هيكلة خطط المشروع ومتابعة المراحل وإدارة المخرجات",
+              "نقل المتطلبات بين أصحاب المصلحة وفريق التطوير"
+            ]
+          },
+          "iso": {
+            "role": "مساعدة طلابية، مكتب الطلاب الدوليين",
+            "org": "جامعة هاليتش",
+            "place": "إسطنبول",
+            "points": [
+              "دعم التسجيل والتحقق من الوثائق والتوجيه للطلاب الدوليين",
+              "تقديم الدعم بثلاث لغات: الإنجليزية والعربية والتركية"
+            ]
+          },
+          "mrbit-fullstack": {
+            "role": "متدرّبة مطوّرة Full-Stack للذكاء الاصطناعي",
+            "org": "أكاديمية Mr Bit",
+            "place": "إسطنبول",
+            "points": [
+              "بناء منصة SaaS متعددة المستأجرين على Laravel لتوليد المحتوى عبر ChatGPT",
+              "النشر الاجتماعي عبر OAuth واشتراكات Stripe وصلاحيات الأدوار وواجهات REST (Sanctum)"
+            ]
+          },
+          "mrbit-backend": {
+            "role": "متدرّبة مطوّرة واجهات خلفية (Backend)",
+            "org": "أكاديمية Mr Bit",
+            "place": "إسطنبول",
+            "points": [
+              "تصميم خلفية متجر إلكتروني متعدد البائعين باستخدام Laravel وMySQL",
+              "تكامل واجهات الشحن وكشف الاحتيال وDocker وCI/CD"
+            ]
+          },
+          "tour-guide": {
+            "role": "مرشدة سياحية متطوّعة",
+            "org": "برنامج ثقافي مجتمعي",
+            "place": "إسطنبول",
+            "points": [
+              "إرشاد مجموعات دولية في المواقع التاريخية بإسطنبول بثلاث لغات"
+            ]
+          },
+          "customer-service": {
+            "role": "ممثلة خدمة العملاء",
+            "org": "منصة تجارة إلكترونية",
+            "place": "إسطنبول · عن بُعد",
+            "points": [
+              "حل استفسارات العملاء الدوليين وإدارة ملاحظاتهم"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "intro": "الأدوات التي أعتمد عليها.",
+        "groups": {
+          "languages": "لغات البرمجة",
+          "ai": "الذكاء الاصطناعي وتعلّم الآلة",
+          "web": "تطوير الويب",
+          "tools": "الأدوات والمنصات"
+        },
+        "spokenTitle": "اللغات",
+        "spoken": [
+          "العربية (اللغة الأم)",
+          "الإنجليزية (بطلاقة)",
+          "التركية (B2)"
+        ]
+      },
+      "contact": {
+        "body": "منفتحة على فرص العمل في هندسة البرمجيات والذكاء الاصطناعي وتعلّم الآلة. البريد الإلكتروني هو أسرع طريقة للتواصل معي.",
+        "email": "البريد الإلكتروني",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "medium": "Medium"
+      },
+      "blog": {
+        "body": "أكتب عن الذكاء الاصطناعي والتعلّم المعزّز وما أتعلّمه في رحلتي.",
+        "cta": "اقرأ على Medium"
+      },
+      "forest": {
+        "eyebrow": "منظومة الذكاء الاصطناعي الأخضر",
+        "title": "شاهد خبرتي تنمو",
+        "intro": "الجذع هو شهادتي، وكل غصن دورٌ عملت فيه، وكل ورقة متوهّجة مشروع. مرّر للأسفل لتنمو الشجرة.",
+        "sky": "السماء متزامنة مع توقيتك المحلي",
+        "phases": {
+          "night": "ليل",
+          "dawn": "فجر",
+          "day": "نهار",
+          "dusk": "غروب"
+        },
+        "rootsLabel": "الجذور · 2022",
+        "rootsText": "بكالوريوس هندسة البرمجيات، جامعة هاليتش",
+        "viewProject": "عرض المشروع"
+      },
+      "contactForm": {
+        "title": "المحطة الأرضية",
+        "intro": "أرسل رسالة وستحملها طائرة مسيّرة إلى بريدي.",
+        "name": "اسمك",
+        "email": "بريدك الإلكتروني",
+        "message": "الرسالة",
+        "send": "أطلق الرسالة",
+        "sending": "الطائرة في طريقها…",
+        "sent": "تم التسليم. سأردّ قريبًا.",
+        "error": "حدث خطأ ما. يُرجى مراسلتي عبر البريد مباشرة.",
+        "fallback": "فُتح تطبيق البريد والرسالة جاهزة للإرسال."
+      },
+      "co2": {
+        "badge": "هذه الزيارة ≈ {g} غ CO₂",
+        "detail": "تم نقل {mb} ميغابايت، تقدير مباشر وفق نموذج Sustainable Web Design."
+      }
+    },
+    "tr": {
+      "langName": "Türkçe",
+      "dir": "ltr",
+      "ui": {
+        "close": "Kapat",
+        "viewRepo": "Depoyu görüntüle",
+        "repoSoon": "Depo yakında · GitHub profili",
+        "present": "Devam ediyor",
+        "downloadCv": "CV'yi indir",
+        "skip": "Bölümlere geç",
+        "hint": "Keşfetmek için bir drona tıklayın (veya Tab tuşunu kullanın)",
+        "language": "Dil",
+        "sections": "Portfolyo bölümleri",
+        "details": "Ayrıntıları göster",
+        "hideDetails": "Ayrıntıları gizle",
+        "open": "Aç",
+        "agent": "RL ajanı",
+        "episode": "bölüm",
+        "reward": "ödül",
+        "scrollHint": "İnmek için kaydırın"
+      },
+      "hero": {
+        "name": "Rofayda Taha",
+        "role": "Yazılım Mühendisi · Yapay Zekâ ve Pekiştirmeli Öğrenme",
+        "tagline": "Eğitimimle full-stack mühendis, merakımla yapay zekâ geliştiricisiyim. Karmaşık fikirleri, arkasındaki araştırmadan insanların gerçekten kullandığı ürüne kadar akıllı yazılımlara dönüştürüyorum."
+      },
+      "nav": {
+        "about": "Hakkımda",
+        "projects": "Projeler",
+        "experience": "Deneyim",
+        "skills": "Yetenekler",
+        "contact": "İletişim",
+        "blog": "Blog"
+      },
+      "about": {
+        "photoAlt": "Rofayda Taha'nın portresi",
+        "paragraphs": [
+          "Haliç Üniversitesi Yazılım Mühendisliği mezunuyum (İstanbul, 2022–2026). Yazılımın öğrenen sistemlerle buluştuğu noktada çalışıyorum: pekiştirmeli öğrenme, çok ajanlı koordinasyon ve full-stack web platformları.",
+          "Stajlarımda Laravel ile bir SaaS platformu ve çok satıcılı bir e-ticaret altyapısı geliştirdim. Arama-kurtarma için PPO ile bir drone sürüsü eğittim ve şu anda Katar'daki bir hukuk hizmetleri şirketi için mobil uygulama geliştirme sürecini koordine ediyorum.",
+          "Arapça, İngilizce ve Türkçe konuşuyorum. Yapay zekânın yalnızca akıllı değil, kaynak açısından da verimli olmasını önemsiyorum; bitirme makalemin konusu da Yeşil Yapay Zekâ."
+        ],
+        "facts": [
+          {
+            "label": "Konum",
+            "value": "İstanbul, Türkiye"
+          },
+          {
+            "label": "Eğitim",
+            "value": "Yazılım Mühendisliği Lisans, Haliç Üniversitesi"
+          },
+          {
+            "label": "Diller",
+            "value": "Arapça · İngilizce · Türkçe (B2)"
+          },
+          {
+            "label": "Odak",
+            "value": "Pekiştirmeli öğrenme · Çok ajanlı sistemler · Full-stack"
+          }
+        ]
+      },
+      "projects": {
+        "intro": "Kısa özet ve depo bağlantısı için bir proje seçin.",
+        "items": {
+          "drone-swarm": {
+            "name": "Otonom Drone Sürüsü Koordinasyonu",
+            "summary": "Özel bir Gymnasium afet bölgesi simülasyonunda, parametre paylaşımlı PPO ile eğitilmiş 3 dronlu arama-kurtarma sürüsü.",
+            "highlights": [
+              "Kazazedelerin konumu %64 daha hızlı belirleniyor",
+              "%96 tespit başarı oranı",
+              "Termal kamera + UWB radar füzyonu sahte hedefleri eliyor ve enkaz altındaki solunumu tespit ediyor",
+              "Seyrek ödül sorununu çözmek için potansiyel tabanlı ödül şekillendirme"
+            ]
+          },
+          "green-ai": {
+            "name": "Yeşil Yapay Zekâ Paradigmaları (bitirme makalesi)",
+            "summary": "Sürdürülebilir makine öğrenmesi için kaynak tahsisi yöntemleri üzerine sistematik bir haritalama çalışması.",
+            "highlights": [
+              "Enerji verimli algoritmik optimizasyonlar",
+              "Derin öğrenme eğitim profilleri",
+              "Kaynak tahsisi modelleri"
+            ]
+          },
+          "ai-social-saas": {
+            "name": "Yapay Zekâ Destekli Sosyal Medya SaaS",
+            "summary": "ChatGPT API ile gönderi yazan ve bunları Facebook, Instagram ve Twitter'da yayınlayan çok kiracılı bir Laravel platformu.",
+            "highlights": [
+              "Uyumluluk için OpenAI moderasyonu",
+              "Laravel kuyrukları + Redis ile zamanlanmış paylaşım",
+              "Stripe abonelikleri, RBAC, ekip iş akışları ve çoklu dil desteği",
+              "Analitik ve duygu analizi panoları"
+            ]
+          },
+          "multivendor-ecommerce": {
+            "name": "Çok Satıcılı E-ticaret Altyapısı",
+            "summary": "Alt sipariş bölme, satıcı kaydı ve çoklu para birimi fiyatlandırması sunan ölçeklenebilir bir Laravel/MySQL altyapısı.",
+            "highlights": [
+              "Lojistik API'leri ile gerçek zamanlı kargo takibi",
+              "Ödemelerde yapay zekâ destekli dolandırıcılık tespiti",
+              "Ürün önerileri ve satıcı analitiği",
+              "Docker, CI/CD, SQLi/XSS koruması"
+            ]
+          }
+        }
+      },
+      "experience": {
+        "intro": "Müşteri hizmetlerinden bir mobil uygulama projesini koordine etmeye.",
+        "items": {
+          "sanad": {
+            "role": "Proje Koordinasyonu ve Mobil Uygulama Geliştirme Asistanı",
+            "org": "Sanad Şirketi",
+            "place": "Katar · Uzaktan",
+            "points": [
+              "Bir hukuk hizmetleri şirketi için mobil uygulama geliştirme sürecini planlama ve koordine etme",
+              "Proje planlarını yapılandırma, kilometre taşlarını takip etme ve teslimatları yönetme",
+              "Paydaşlar ile geliştirme ekibi arasında gereksinimleri iletme"
+            ]
+          },
+          "iso": {
+            "role": "Öğrenci Asistanı, Uluslararası Öğrenci Ofisi",
+            "org": "Haliç Üniversitesi",
+            "place": "İstanbul",
+            "points": [
+              "Uluslararası öğrencilere kayıt, belge doğrulama ve oryantasyon desteği",
+              "İngilizce, Arapça ve Türkçe olmak üzere üç dilde destek"
+            ]
+          },
+          "mrbit-fullstack": {
+            "role": "Full-Stack Yapay Zekâ Geliştirici Stajyeri",
+            "org": "Mr Bit Academy",
+            "place": "İstanbul",
+            "points": [
+              "ChatGPT ile içerik üreten çok kiracılı bir Laravel SaaS geliştirme",
+              "OAuth ile sosyal paylaşım, Stripe abonelikleri, RBAC ve REST API'ler (Sanctum)"
+            ]
+          },
+          "mrbit-backend": {
+            "role": "Backend Geliştirici Stajyeri",
+            "org": "Mr Bit Academy",
+            "place": "İstanbul",
+            "points": [
+              "Laravel/MySQL ile çok satıcılı bir e-ticaret altyapısı tasarlama",
+              "Lojistik API entegrasyonları, dolandırıcılık tespiti, Docker ve CI/CD"
+            ]
+          },
+          "tour-guide": {
+            "role": "Gönüllü Tur Rehberi",
+            "org": "Topluluk Kültür Programı",
+            "place": "İstanbul",
+            "points": [
+              "İstanbul'un tarihi mekânlarında uluslararası gruplara üç dilde rehberlik"
+            ]
+          },
+          "customer-service": {
+            "role": "Müşteri Hizmetleri Temsilcisi",
+            "org": "E-ticaret Platformu",
+            "place": "İstanbul · Uzaktan",
+            "points": [
+              "Uluslararası müşteri taleplerini çözme ve geri bildirim süreçlerini yönetme"
+            ]
+          }
+        }
+      },
+      "skills": {
+        "intro": "En sık kullandığım araçlar.",
+        "groups": {
+          "languages": "Programlama dilleri",
+          "ai": "Yapay zekâ ve makine öğrenmesi",
+          "web": "Web geliştirme",
+          "tools": "Araçlar ve platformlar"
+        },
+        "spokenTitle": "Konuşulan diller",
+        "spoken": [
+          "Arapça (ana dil)",
+          "İngilizce (akıcı)",
+          "Türkçe (B2)"
+        ]
+      },
+      "contact": {
+        "body": "Yazılım mühendisliği ve yapay zekâ/makine öğrenmesi pozisyonlarına açığım. Bana en hızlı e-posta ile ulaşabilirsiniz.",
+        "email": "E-posta",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "medium": "Medium"
+      },
+      "blog": {
+        "body": "Yapay zekâ, pekiştirmeli öğrenme ve bu yolda öğrendiklerim hakkında yazıyorum.",
+        "cta": "Medium'da oku"
+      },
+      "forest": {
+        "eyebrow": "Yeşil Yapay Zekâ Ekosistemi",
+        "title": "Deneyimimin büyüyüşünü izleyin",
+        "intro": "Gövde diplomam, her dal bir görev, her parlayan yaprak bir proje. Ağacı büyütmek için kaydırın.",
+        "sky": "Gökyüzü yerel saatinize göre",
+        "phases": {
+          "night": "gece",
+          "dawn": "şafak",
+          "day": "gündüz",
+          "dusk": "akşam"
+        },
+        "rootsLabel": "Kökler · 2022",
+        "rootsText": "Yazılım Mühendisliği Lisans, Haliç Üniversitesi",
+        "viewProject": "Projeyi gör"
+      },
+      "contactForm": {
+        "title": "Yer istasyonu",
+        "intro": "Bir mesaj gönderin, bir drone onu gelen kutuma taşısın.",
+        "name": "Adınız",
+        "email": "E-posta adresiniz",
+        "message": "Mesaj",
+        "send": "Mesajı fırlat",
+        "sending": "Drone yolda…",
+        "sent": "Teslim edildi. En kısa sürede yanıt vereceğim.",
+        "error": "Bir sorun oluştu. Lütfen bana doğrudan e-posta gönderin.",
+        "fallback": "E-posta uygulamanız mesaj hazır şekilde açıldı."
+      },
+      "co2": {
+        "badge": "Bu ziyaret ≈ {g} g CO₂",
+        "detail": "{mb} MB aktarıldı; Sustainable Web Design modeliyle canlı tahmin."
+      }
+    }
+  }
+}
