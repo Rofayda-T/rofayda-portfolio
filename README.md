@@ -26,7 +26,7 @@ To have messages emailed to you directly instead:
 
 ## Preview the sky
 The sky follows the visitor's local time. To preview other times, add `?sky=dawn`, `?sky=day`,
-`?sky=dusk` or `?sky=night` to the address, e.g. http://localhost:3000/?sky=dawn
+`?sky=dusk` or `?sky=night` to the address, e.g. [http://localhost:3000/?sky=dawn](https://rofayda-portfolio.vercel.app/)
 
 ## Where things live
 - `components/SwarmHero.tsx`: orbit, neural layer, RL agent, scroll descent
